@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+ai-agent/
+
+# Training output
+*tensorboard*/
+logs/
+training_evolution*.gif
+
+# Tools and editors
+graphify-out/
+.ipynb_checkpoints/
+.vscode/

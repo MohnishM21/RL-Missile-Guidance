@@ -1,0 +1,9 @@
+gymnasium
+stable-baselines3
+torch
+numpy
+scipy
+matplotlib
+pillow
+tensorboard
+ipython
